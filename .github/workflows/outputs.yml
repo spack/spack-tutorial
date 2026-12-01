@@ -29,7 +29,7 @@ jobs:
 
     - name: Download container from artifact if PR
       if: github.event_name == 'pull_request' && inputs.with_pr_container
-      uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c  # v4.1.7
+      uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333  # v4.1.7
       with:
         name: tutorial-container
         path: /tmp
